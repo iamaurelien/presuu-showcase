@@ -1,0 +1,23 @@
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+*secret*
+
+# Cloudflare / Wrangler
+.wrangler/
+.dev.vars
+wrangler.toml
+wrangler.jsonc
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
