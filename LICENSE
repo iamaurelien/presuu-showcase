@@ -1,0 +1,10 @@
+Copyright (c) 2026 Aurélien Grare
+
+This repository contains a public portfolio write-up, public landing page
+screenshots, and a simplified illustration snippet for Presuu (https://presuu.es).
+
+- The Presuu product, brand, domain, design assets, and application source code
+  are NOT licensed under this repository and remain proprietary, all rights
+  reserved.
+- The standalone illustrative snippet in `docs/posthog-ingest-proxy.example.ts`
+  is provided as-is for reading and reference, without warranty of any kind.
